@@ -40,7 +40,7 @@ def save_score(score):
 
 # Load questions from JSON file 
 def load_questions(filename="questions.json"):
-    with open(filename, "r") as file:
+    with open(filename, encoding="utf-8") as file:
         return json.load(file)
 
 # Utility function to wrap long text

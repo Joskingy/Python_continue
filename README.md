@@ -30,38 +30,38 @@ Beaver Jumper is a fun and educational side-scroller built with Python and Pygam
 
 ```
 beaver-jumper/
-├── main.py
-├── background.png
+├── app.py
+├── beaver.png
 ├── beaver_game.db
-├── topics/
-│   ├── data_structures.json
-│   ├── algorithms.json
-│   ├── ml.json
-│   ├── dl.json
+└── topics/
 ```
 
 ---
 
 ## 🚀 How to Run
 
-1. **Install requirements**:
+From the project root, install Pygame and start the game.
+
+1. **Install Pygame**
    ```bash
-   pip install pygame
+   python -m pip install pygame
    ```
 
-2. **Run the game**:
+2. **Run the game**
    ```bash
-   python main.py
+   python app.py
    ```
 
-3. **Controls**:
+3. **Controls**
    - `SPACE` – Jump
    - `A/B/C` – Answer during question
    - `R` – Restart after game over
    - `S` – Start game from menu
    - `H` – View high scores
    - `Q` – Quit game
-   - `1/2/3/4` – Select topic
+   - `Up/Down` and `Enter` – Select a topic
+
+Run the question bank check with `python -m unittest discover -s tests`.
 
 ---
 

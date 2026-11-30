@@ -82,13 +82,13 @@
             "answer": "A"
         },
         {
-            "question": "Which command is used to create a new Terraform module?",
+            "question": "How do you define a Terraform module?",
             "options": [
-                "A) terraform init",
-                "B) terraform plan",
-                "C) terraform apply"
+                "A) Run terraform init with a module name.",
+                "B) Put the configuration files in one directory.",
+                "C) Add a module entry to the state file."
             ],
-            "answer": "None, modules are created manually by organizing configuration files."
+            "answer": "B"
         },
         {
             "question": "What is the purpose of a 'state' file in Terraform?",

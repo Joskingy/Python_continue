@@ -37,15 +37,6 @@
             "answer": "A"
         },
         {
-            "question": "What is the purpose of the 'runs-on' keyword in a GitHub Actions workflow?",
-            "options": [
-                "A) To define the environment where the job will run",
-                "B) To specify the actions to be executed",
-                "C) To schedule when the workflow should run"
-            ],
-            "answer": "A"
-        },
-        {
             "question": "Which action is commonly used to set up a Python environment in a GitHub Actions workflow?",
             "options": [
                 "A) actions/checkout@v2",
@@ -111,7 +102,7 @@
         {
             "question": "What is the purpose of the 'env' keyword in a GitHub Actions workflow?",
             "options": [
-                "A) To define environment variables for the job",
+                "A) To set environment variables for a workflow, job, or step",
                 "B) To specify the actions to be executed",
                 "C) To schedule when the workflow should run"
             ],
@@ -145,11 +136,11 @@
             "answer": "C"
         },
         {
-            "question": "What is the purpose of the 'strategy' keyword in a GitHub Actions workflow?",
+            "question": "What does 'strategy.matrix' define in a GitHub Actions job?",
             "options": [
                 "A) To define environment variables for the job",
                 "B) To specify conditions under which a step or job should run",
-                "C) To configure different execution strategies for jobs"
+                "C) The combinations of values used to run job variants"
             ],
             "answer": "C"
         },
@@ -325,29 +316,11 @@
             "answer": "C"
         },
         {
-            "question": "What is the purpose of the 'env' keyword in a GitHub Actions workflow?",
-            "options": [
-                "A) To define environment variables for the job",
-                "B) To specify conditions under which a step or job should run",
-                "C) To configure different execution strategies for jobs"
-            ],
-            "answer": "A"
-        },
-        {
             "question": "Which action is commonly used to deploy code to Azure in a GitHub Actions workflow?",
             "options": [
                 "A) actions/checkout@v2",
                 "B) actions/setup-python@v2",
                 "C) actions/deploy-to-azure@v1"
-            ],
-            "answer": "C"
-        },
-        {
-            "question": "What is the purpose of the 'strategy' keyword in a GitHub Actions workflow?",
-            "options": [
-                "A) To define environment variables for the job",
-                "B) To specify conditions under which a step or job should run",
-                "C) To configure different execution strategies for jobs"
             ],
             "answer": "C"
         },

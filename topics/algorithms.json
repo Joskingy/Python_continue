@@ -136,7 +136,7 @@
             "answer": "B"
         },
         {
-            "question": "Which algorithm is used to find the maximum bipartite matching in a graph?",
+            "question": "Which algorithm assigns workers to jobs at minimum total cost?",
             "options": [
                 "A) Dijkstra's Algorithm",
                 "B) Ford-Fulkerson Method",
@@ -154,7 +154,7 @@
             "answer": "B"
         },
         {
-            "question": "Which algorithm is used to find the shortest path in a graph with negative cycles?",
+            "question": "Which algorithm is designed to find all-pairs shortest paths?",
             "options": [
                 "A) Dijkstra's Algorithm",
                 "B) Bellman-Ford Algorithm",
@@ -226,11 +226,11 @@
             "answer": "B"
         },
         {
-            "question": "Which algorithm is used to find the shortest path in a graph with negative weights and cycles?",
+            "question": "What can Bellman-Ford report besides shortest paths?",
             "options": [
-                "A) Dijkstra's Algorithm",
-                "B) Bellman-Ford Algorithm",
-                "C) Floyd-Warshall Algorithm"
+                "A) A minimum spanning tree",
+                "B) A negative cycle reachable from the source",
+                "C) A topological ordering of the vertices"
             ],
             "answer": "B"
         },
@@ -244,29 +244,11 @@
             "answer": "B"
         },
         {
-            "question": "Which algorithm is used to find the maximum bipartite matching in a graph?",
-            "options": [
-                "A) Dijkstra's Algorithm",
-                "B) Ford-Fulkerson Method",
-                "C) Hungarian Algorithm"
-            ],
-            "answer": "C"
-        },
-        {
             "question": "What is the time complexity of radix sort when k (number of digits) is much larger than n?",
             "options": [
                 "A) O(1)",
                 "B) O(nk)",
                 "C) O(n log n)"
-            ],
-            "answer": "B"
-        },
-        {
-            "question": "Which algorithm is used to find the shortest path in a graph with negative weights and cycles?",
-            "options": [
-                "A) Dijkstra's Algorithm",
-                "B) Bellman-Ford Algorithm",
-                "C) Floyd-Warshall Algorithm"
             ],
             "answer": "B"
         },
@@ -278,15 +260,6 @@
                 "C) O(n log n)"
             ],
             "answer": "B"
-        },
-        {
-            "question": "Which algorithm is used to find the longest increasing subsequence in a sequence?",
-            "options": [
-                "A) Dijkstra's Algorithm",
-                "B) Bellman-Ford Algorithm",
-                "C) Dynamic Programming"
-            ],
-            "answer": "C"
         }
     ]
 }
